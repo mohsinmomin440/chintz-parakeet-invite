@@ -64,34 +64,15 @@ export const INVITE_ITEMS = [
 
 export const CELEBRATION_STRIPS = [
   {
-    id: 'strip2',
-    src: '/assets/strip2.webp',
-    alt: 'A flower-draped mandap and a garlanded swing with a ring box',
-    blocks: [
-      {
-        id: 'engagement',
-        x: 40,
-        y: 55.5,
-        lines: [
-          { className: 'date', text: '24th January 2027' },
-          { className: 'small', text: 'Sunday' },
-          { className: 'title', text: 'Roka &' },
-          { className: 'title', text: 'Engagement' },
-          { className: 'time', text: '6:00 PM – 10:30 PM' },
-          { className: 'small', text: VENUE_NAME },
-        ],
-      },
-    ],
-  },
-  {
     id: 'strip4',
     src: '/assets/strip4.webp',
-    alt: 'A sandstone haveli gateway surrounded by flowers',
+    alt: 'Floral borders with a single flowering sprig',
+    height: 1520,
     blocks: [
       {
         id: 'closing',
         x: 50,
-        y: 58.5,
+        y: 11.5,
         lines: [
           { className: 'body', text: 'We eagerly await' },
           { className: 'body', text: 'your presence and blessings' },
@@ -100,7 +81,7 @@ export const CELEBRATION_STRIPS = [
       {
         id: 'signoff',
         x: 50,
-        y: 90,
+        y: 78.7,
         lines: [
           { className: 'sign', text: 'Invited by' },
           { className: 'family', text: 'Ajaysingh Balistersingh Bhadouria' },

@@ -120,11 +120,12 @@ export default function App() {
         {CELEBRATION_STRIPS.map((strip) => (
           <section className="strip relative block" key={strip.id}>
             <img
-              className="art block aspect-[1/3] h-auto w-full"
+              className="art block h-auto w-full"
+              style={{ aspectRatio: `1080 / ${strip.height}` }}
               src={strip.src}
               alt={strip.alt}
               width={1080}
-              height={3240}
+              height={strip.height}
               loading="lazy"
             />
             {strip.blocks.map((block) => (
