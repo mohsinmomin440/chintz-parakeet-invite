@@ -284,7 +284,36 @@
     animation: breathe 2.4s ease-in-out infinite;
   }
 
+  /* soft paper halo so the cover button stays readable when a short
+     (landscape) screen pushes it over the artwork */
+  .open::before {
+    content: "";
+    position: absolute;
+    inset: -6cqw -10cqw;
+    z-index: -1;
+    border-radius: 50%;
+    background: radial-gradient(
+      closest-side,
+      rgba(242, 227, 208, 0.94) 60%,
+      rgba(242, 227, 208, 0)
+    );
+  }
+
   /* sound toggle */
+  @media (max-width: 400px) {
+    .sound {
+      width: 36px !important;
+      height: 36px !important;
+      right: 6px !important;
+      bottom: 12px !important;
+    }
+
+    .sound svg {
+      width: 16px !important;
+      height: 16px !important;
+    }
+  }
+
   .sound.off .on,
   .sound:not(.off) .mute {
     display: none;

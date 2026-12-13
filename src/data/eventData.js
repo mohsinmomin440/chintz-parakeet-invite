@@ -14,6 +14,8 @@ export const SITE_CONFIG = {
   hashtag: '#SumitKiDevanshi',
   footerText: 'Devanshi & Sumit · January 2027',
   coverButtonLabel: 'Tap to open',
+  musicCredit: 'Music: “Upbeat Sitar” by Antti Luode · CC BY 3.0',
+  musicCreditUrl: 'https://commons.wikimedia.org/wiki/File:Upbeat_Sitar_(Antti_Luode).mp3',
   saveTheDate: {
     heading: 'Save the Date',
     venuePrefix: 'Sunday, 24th January 2027 at',

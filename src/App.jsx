@@ -149,6 +149,14 @@ export default function App() {
 
         <footer className="pt-[4cqw] pb-[7cqw] text-center text-[3.8cqw] tracking-[0.12em] opacity-[0.78]">
           {SITE_CONFIG.footerText}
+          <a
+            className="mt-[1.5cqw] block text-[2.8cqw] tracking-[0.04em] text-inherit no-underline opacity-80"
+            href={SITE_CONFIG.musicCreditUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            {SITE_CONFIG.musicCredit}
+          </a>
         </footer>
       </main>
 

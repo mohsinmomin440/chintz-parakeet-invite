@@ -27,7 +27,7 @@ All text, the date, venue, hashtag, contact numbers and asset paths are in `src/
 - Invitation lines: `INVITE_ITEMS`
 - Event, closing and RSVP blocks: `CELEBRATION_STRIPS`
 
-Images and music are in `public/assets/`. Link-preview text and image are in `index.html`.
+Images and music are in `public/assets/`. Background music: "Upbeat Sitar" by Antti Luode (CC BY 3.0, via Wikimedia Commons), credited in the page footer. Link-preview text and image are in `index.html`.
 
 ## Deploy
 
