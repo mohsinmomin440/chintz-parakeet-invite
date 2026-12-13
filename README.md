@@ -31,4 +31,4 @@ Images and music are in `public/assets/`. Link-preview text and image are in `in
 
 ## Deploy
 
-The repository is connected to Vercel: every push to `main` deploys to production.
+Live at https://devanshi-sumit.vercel.app. The repository is connected to Vercel: every push to `main` deploys to production.
