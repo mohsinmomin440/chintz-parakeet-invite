@@ -72,13 +72,13 @@ export const CELEBRATION_STRIPS = [
   {
     id: 'strip2',
     src: '/assets/strip2.webp',
-    alt: 'A flower-draped mandap and a garlanded swing with a ring box',
-    height: 3240,
+    alt: 'A garlanded swing with parakeets and a ring box',
+    height: 1678,
     blocks: [
       {
         id: 'engagement',
         x: 40,
-        y: 55.5,
+        y: 15.5,
         lines: [
           { className: 'date', text: '24th January 2027' },
           { className: 'small', text: 'Sunday' },
