@@ -75,14 +75,14 @@ export default function App() {
             height={3240}
           />
 
-          <RevealBlock x={76} y={11.4} className="logo" initialVisible>
+          <RevealBlock x={79} y={12.2} className="logo" initialVisible>
             <img
               src={SITE_CONFIG.assets.logo}
               alt={SITE_CONFIG.coupleNames}
               width={SITE_CONFIG.assets.logoWidth}
               height={SITE_CONFIG.assets.logoHeight}
               decoding="async"
-              className="block h-auto w-[34cqw]"
+              className="mx-auto block h-auto w-[30cqw]"
               style={{ '--i': 0 }}
             />
             <span className="t hashtag" style={{ '--i': 1 }}>
