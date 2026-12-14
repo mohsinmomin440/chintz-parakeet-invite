@@ -108,7 +108,14 @@ export default function App() {
                   className={`t ${item.className}`}
                   style={{ '--i': delayIndex }}
                 >
-                  {item.text}
+                  {item.altInitial ? (
+                    <>
+                      <span className="alt-initial">{item.text[0]}</span>
+                      {item.text.slice(1)}
+                    </>
+                  ) : (
+                    item.text
+                  )}
                 </span>
               );
             })}

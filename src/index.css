@@ -126,6 +126,12 @@
     --s: 56;
     --lh: 1.12;
     font-weight: 500;
+    color: var(--red);
+  }
+
+  /* Pinyon Script's capital S reads poorly; swap in Great Vibes for it */
+  .alt-initial {
+    font-family: "Great Vibes", cursive;
   }
 
   .small {
